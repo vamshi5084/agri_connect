@@ -1,0 +1,39 @@
+# Projects root .gitignore
+
+# Dependencies
+node_modules/
+**/node_modules/
+venv/
+**/venv/
+.venv/
+**/venv_mac/
+__pycache__/
+**/*.py[cod]
+
+# Artifacts & Build outputs
+dist/
+**/dist/
+.dist/
+**/uploads/
+**/logs/
+*.log
+
+# Environment secrets
+.env
+.env.local
+.flaskenv
+
+# OS-Specific
+.DS_Store
+Thumbs.db
+
+# IDE and Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Trained models (if we want to exclude them, usually good for GitHub)
+# backend/models/*.pkl
+# image_detection/potato_disease_model.keras
+# image_detection/potato_disease_model.h5
